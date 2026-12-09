@@ -10,9 +10,10 @@ This repository holds the releases of the KaiCam add-on for Blender.
 You need Blender 5.1 or newer on a Mac with Apple silicon (macOS 14 or newer), and the
 KaiCam app on an iPhone on the same network.
 
-1. In Blender, open Edit > Preferences > Get Extensions.
-2. Open Repositories, click +, and choose Add Remote Repository.
-3. Enter this address:
+1. In Blender, open Edit > Preferences. Under System > Network, tick Allow Online
+   Access if it is off.
+2. In Get Extensions, open Repositories, click +, and choose Add Remote Repository.
+3. Enter this address, and tick Check for Updates on Startup:
 
    ```
    https://github.com/kaitoi-labs/kaicam/releases/latest/download/index.json
@@ -20,7 +21,7 @@ KaiCam app on an iPhone on the same network.
 
 4. Find KaiCam in Get Extensions and install it.
 
-Blender offers each new release as an update.
+Blender then offers each new release as an update.
 
 ## Licences
 
